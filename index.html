@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WebStart — learn HTML, CSS, and JavaScript by building real websites." />
+  <title>WebStart — Learn Web Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-html" viewBox="0 0 48 48">
+      <path fill="#e44d26" d="M5 3h38l-3.5 39L24 46 8.5 42z" />
+      <path fill="#f16529" d="M24 6v36.2l12.5-3.5 3-32.7z" />
+      <path fill="#fff" d="M13 11h22l-.5 5H18.4l.4 5h15.3l-1.2 13.2L24 36.7l-8.9-2.5-.6-7h5l.3 3.1 4.2 1.2 4.2-1.2.4-4.3H14.1z" />
+    </symbol>
+    <symbol id="icon-css" viewBox="0 0 48 48">
+      <path fill="#1572b6" d="M5 3h38l-3.5 39L24 46 8.5 42z" />
+      <path fill="#33a9dc" d="M24 6v36.2l12.5-3.5 3-32.7z" />
+      <path fill="#fff" d="M13 11h23l-.6 5H18.5l.4 5h16l-1.4 13.2L24 36.8l-9-2.6-.6-7h5l.3 3.1 4.3 1.2 4.6-1.3.4-4.2H14.2z" />
+    </symbol>
+    <symbol id="icon-js" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="4" fill="#f7df1e" />
+      <text x="8" y="38" fill="#1c1b18" font-family="Arial, sans-serif" font-size="25" font-weight="700">JS</text>
+    </symbol>
+  </svg>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">&lt;/&gt;</span><span>WebStart</span></a>
+    <nav class="topnav"><a href="#tracks">Tracks</a><a href="#docs">Lessons</a><a href="#homework">Homework</a></nav>
+    <div class="header-actions">
+      <button class="search-trigger" id="searchTrigger"><span>⌕</span><span>Search docs</span><kbd>Ctrl K</kbd></button>
+      <button class="icon-button" id="themeToggle" aria-label="Toggle theme">☾</button>
+      <button class="icon-button menu-button" id="menuToggle" aria-label="Open lessons">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-badge"><span></span> Complete beginner web-development course</div>
+      <h1>Learn the web.<br /><em>Build what you imagine.</em></h1>
+      <p class="hero-copy">A practical path through HTML, CSS, and JavaScript—from your first page to responsive, interactive websites.</p>
+      <div class="hero-actions"><a class="button primary" href="#html-foundations">Start learning <span>→</span></a><a class="button secondary" href="#tracks">Explore tracks</a></div>
+      <div class="hero-code code-window">
+        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>index.html</span><span class="status"><i></i> Live</span></div>
+        <pre><code><span class="line-num">1</span><span class="html-tag">&lt;main</span> <span class="html-attr">class</span>=<span class="str">"hero"</span><span class="html-tag">&gt;</span>
+<span class="line-num">2</span>  <span class="html-tag">&lt;h1&gt;</span>Hello, web!<span class="html-tag">&lt;/h1&gt;</span>
+<span class="line-num">3</span>  <span class="html-tag">&lt;button</span> <span class="html-attr">id</span>=<span class="str">"hello"</span><span class="html-tag">&gt;</span>Click me<span class="html-tag">&lt;/button&gt;</span>
+<span class="line-num">4</span><span class="html-tag">&lt;/main&gt;</span>
+<span class="line-num">5</span>
+<span class="line-num">6</span><span class="kw">const</span> button = document.<span class="fn">querySelector</span>(<span class="str">'#hello'</span>);
+<span class="line-num">7</span>button.<span class="fn">addEventListener</span>(<span class="str">'click'</span>, () =&gt; {
+<span class="line-num">8</span>  button.textContent = <span class="str">'You built this!'</span>;
+<span class="line-num">9</span>});</code></pre>
+        <div class="console-output"><span>●</span> Changes appear instantly <i></i></div>
+      </div>
+      <div class="hero-stats"><div><strong>18</strong><span>Guided lessons</span></div><div><strong>3</strong><span>Complete tracks</span></div><div><strong>0</strong><span>Experience needed</span></div></div>
+    </section>
+
+    <section class="why-section" id="tracks">
+      <div class="section-heading"><span class="eyebrow">THE WEB STACK</span><h2>Three technologies.<br />One complete skill.</h2><p>HTML gives a page meaning, CSS shapes how it feels, and JavaScript makes it respond.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card html-card"><span class="feature-icon"><svg aria-hidden="true"><use href="#icon-html"></use></svg></span><h3>HTML</h3><p>Structure content with meaningful elements, accessible forms, media, and metadata.</p><small>STRUCTURE · SEMANTICS · ACCESSIBILITY</small></article>
+        <article class="feature-card css-card"><span class="feature-icon"><svg aria-hidden="true"><use href="#icon-css"></use></svg></span><h3>CSS</h3><p>Design responsive layouts with the box model, Flexbox, Grid, variables, and animation.</p><small>LAYOUT · STYLE · RESPONSIVE DESIGN</small></article>
+        <article class="feature-card js-card"><span class="feature-icon"><svg aria-hidden="true"><use href="#icon-js"></use></svg></span><h3>JavaScript</h3><p>Add logic, handle events, update the DOM, fetch data, and remember user choices.</p><small>LOGIC · INTERACTION · DATA</small></article>
+      </div>
+    </section>
+
+    <section class="path-section">
+      <div class="section-heading compact"><span class="eyebrow">YOUR ROADMAP</span><h2>Learn it in the right order.</h2><p>Each track builds on the last. Finish with a responsive task-dashboard project using all three.</p></div>
+      <div class="track-overview">
+        <a href="#html-foundations"><span class="track-number html"><svg aria-hidden="true"><use href="#icon-html"></use></svg></span><div><small>TRACK ONE · 6 LESSONS</small><h3>Build the structure</h3><p>Write clear, semantic, accessible HTML.</p></div><b>HTML →</b></a>
+        <a href="#css-foundations"><span class="track-number css"><svg aria-hidden="true"><use href="#icon-css"></use></svg></span><div><small>TRACK TWO · 6 LESSONS</small><h3>Design the experience</h3><p>Turn structure into polished responsive layouts.</p></div><b>CSS →</b></a>
+        <a href="#js-foundations"><span class="track-number js"><svg aria-hidden="true"><use href="#icon-js"></use></svg></span><div><small>TRACK THREE · 6 LESSONS</small><h3>Add the behavior</h3><p>Make pages interactive, dynamic, and useful.</p></div><b>JS →</b></a>
+      </div>
+    </section>
+
+    <section class="docs-shell" id="docs">
+      <aside class="docs-sidebar" id="docsSidebar">
+        <div class="sidebar-label">COURSE CONTENTS</div>
+        <nav>
+          <small class="nav-group html-text">HTML</small>
+          <a class="active" href="#html-foundations"><span>01</span>Page foundations</a><a href="#semantic-html"><span>02</span>Semantic HTML</a><a href="#links-media"><span>03</span>Links & media</a><a href="#forms"><span>04</span>Forms</a><a href="#accessibility"><span>05</span>Accessibility</a><a href="#html-metadata"><span>06</span>Metadata & SEO</a>
+          <small class="nav-group css-text">CSS</small>
+          <a href="#css-foundations"><span>07</span>CSS foundations</a><a href="#box-model"><span>08</span>Box model</a><a href="#flexbox"><span>09</span>Flexbox</a><a href="#grid"><span>10</span>CSS Grid</a><a href="#responsive"><span>11</span>Responsive design</a><a href="#modern-css"><span>12</span>Modern CSS</a>
+          <small class="nav-group js-text">JAVASCRIPT</small>
+          <a href="#js-foundations"><span>13</span>JS foundations</a><a href="#functions"><span>14</span>Functions & logic</a><a href="#arrays-objects"><span>15</span>Arrays & objects</a><a href="#dom"><span>16</span>DOM & events</a><a href="#async"><span>17</span>Async & APIs</a><a href="#modules-storage"><span>18</span>Modules & storage</a>
+          <a href="#final-project"><span>★</span>Final project</a><a href="#homework"><span>HW</span>Homework</a>
+        </nav>
+        <div class="progress-card"><div><span>Your progress</span><strong id="progressText">0 / 18</strong></div><div class="progress-track"><i id="progressBar"></i></div><small>One lesson at a time.</small></div>
+      </aside>
+
+      <article class="docs-content">
+        <div class="course-divider html-divider"><span>HTML TRACK</span><strong>Structure and meaning</strong></div>
+        <section class="lesson" id="html-foundations" data-title="HTML page foundations document doctype head body elements tags">
+          <div class="lesson-meta"><span>LESSON 01 · HTML</span><span>15 MIN</span></div><h2>Page foundations</h2><p class="lead">HTML describes what content means. Every page starts with a document type, metadata in <code>&lt;head&gt;</code>, and visible content inside <code>&lt;body&gt;</code>.</p>
+          <div class="code-block"><div class="code-label"><span>INDEX.HTML</span><button class="copy-button">Copy</button></div><pre><code><span class="html-tag">&lt;!doctype html&gt;</span>
+<span class="html-tag">&lt;html</span> <span class="html-attr">lang</span>=<span class="str">"en"</span><span class="html-tag">&gt;</span>
+  <span class="html-tag">&lt;head&gt;</span>
+    <span class="html-tag">&lt;meta</span> <span class="html-attr">charset</span>=<span class="str">"UTF-8"</span> <span class="html-tag">/&gt;</span>
+    <span class="html-tag">&lt;meta</span> <span class="html-attr">name</span>=<span class="str">"viewport"</span> <span class="html-attr">content</span>=<span class="str">"width=device-width, initial-scale=1"</span> <span class="html-tag">/&gt;</span>
+    <span class="html-tag">&lt;title&gt;</span>My first site<span class="html-tag">&lt;/title&gt;</span>
+  <span class="html-tag">&lt;/head&gt;</span>
+  <span class="html-tag">&lt;body&gt;</span>
+    <span class="html-tag">&lt;h1&gt;</span>Hello, web!<span class="html-tag">&lt;/h1&gt;</span>
+    <span class="html-tag">&lt;p&gt;</span>I made this page.<span class="html-tag">&lt;/p&gt;</span>
+  <span class="html-tag">&lt;/body&gt;</span>
+<span class="html-tag">&lt;/html&gt;</span></code></pre></div>
+          <div class="callout"><span>✦</span><div><strong>Try it now</strong><p>Create <code>index.html</code>, paste the example, save it, and open it in any browser.</p></div></div><button class="complete-button" data-lesson="1">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="semantic-html" data-title="Semantic HTML header nav main section article aside footer headings">
+          <div class="lesson-meta"><span>LESSON 02 · HTML</span><span>20 MIN</span></div><h2>Semantic HTML</h2><p class="lead">Semantic elements explain the role of content to browsers, search engines, screen readers, and future developers.</p>
+          <div class="code-block"><div class="code-label"><span>INDEX.HTML</span><button class="copy-button">Copy</button></div><pre><code><span class="html-tag">&lt;header&gt;</span>
+  <span class="html-tag">&lt;nav</span> <span class="html-attr">aria-label</span>=<span class="str">"Main navigation"</span><span class="html-tag">&gt;</span>...<span class="html-tag">&lt;/nav&gt;</span>
+<span class="html-tag">&lt;/header&gt;</span>
+<span class="html-tag">&lt;main&gt;</span>
+  <span class="html-tag">&lt;article&gt;</span>
+    <span class="html-tag">&lt;h1&gt;</span>Article title<span class="html-tag">&lt;/h1&gt;</span>
+    <span class="html-tag">&lt;section&gt;</span>...<span class="html-tag">&lt;/section&gt;</span>
+  <span class="html-tag">&lt;/article&gt;</span>
+<span class="html-tag">&lt;/main&gt;</span>
+<span class="html-tag">&lt;footer&gt;</span>...<span class="html-tag">&lt;/footer&gt;</span></code></pre></div>
+          <div class="tip"><strong>Heading rule</strong><p>Use headings to create a logical outline, not to make text visually larger. CSS handles appearance.</p></div><button class="complete-button" data-lesson="2">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="links-media" data-title="HTML links images picture video audio figure paths alt lazy loading">
+          <div class="lesson-meta"><span>LESSON 03 · HTML</span><span>20 MIN</span></div><h2>Links & media</h2><p class="lead">Links connect documents. Images, audio, and video enrich them—but every resource needs a useful fallback and sensible loading behavior.</p>
+          <div class="code-block"><div class="code-label"><span>INDEX.HTML</span><button class="copy-button">Copy</button></div><pre><code><span class="html-tag">&lt;a</span> <span class="html-attr">href</span>=<span class="str">"/courses.html"</span><span class="html-tag">&gt;</span>View courses<span class="html-tag">&lt;/a&gt;</span>
+
+<span class="html-tag">&lt;figure&gt;</span>
+  <span class="html-tag">&lt;img</span> <span class="html-attr">src</span>=<span class="str">"workspace.jpg"</span> <span class="html-attr">alt</span>=<span class="str">"Laptop showing a code editor"</span> <span class="html-attr">loading</span>=<span class="str">"lazy"</span> <span class="html-tag">/&gt;</span>
+  <span class="html-tag">&lt;figcaption&gt;</span>Our coding workspace<span class="html-tag">&lt;/figcaption&gt;</span>
+<span class="html-tag">&lt;/figure&gt;</span></code></pre></div><button class="complete-button" data-lesson="3">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="forms" data-title="HTML forms input label button validation fieldset select textarea">
+          <div class="lesson-meta"><span>LESSON 04 · HTML</span><span>25 MIN</span></div><h2>Forms & validation</h2><p class="lead">Forms collect information. Labels, correct input types, and browser validation make them easier for everyone to use.</p>
+          <div class="code-block"><div class="code-label"><span>CONTACT.HTML</span><button class="copy-button">Copy</button></div><pre><code><span class="html-tag">&lt;form</span> <span class="html-attr">id</span>=<span class="str">"contact-form"</span><span class="html-tag">&gt;</span>
+  <span class="html-tag">&lt;label</span> <span class="html-attr">for</span>=<span class="str">"email"</span><span class="html-tag">&gt;</span>Email<span class="html-tag">&lt;/label&gt;</span>
+  <span class="html-tag">&lt;input</span> <span class="html-attr">id</span>=<span class="str">"email"</span> <span class="html-attr">name</span>=<span class="str">"email"</span> <span class="html-attr">type</span>=<span class="str">"email"</span> <span class="html-attr">required</span> <span class="html-tag">/&gt;</span>
+
+  <span class="html-tag">&lt;label</span> <span class="html-attr">for</span>=<span class="str">"message"</span><span class="html-tag">&gt;</span>Message<span class="html-tag">&lt;/label&gt;</span>
+  <span class="html-tag">&lt;textarea</span> <span class="html-attr">id</span>=<span class="str">"message"</span> <span class="html-attr">name</span>=<span class="str">"message"</span> <span class="html-attr">required</span><span class="html-tag">&gt;&lt;/textarea&gt;</span>
+  <span class="html-tag">&lt;button</span> <span class="html-attr">type</span>=<span class="str">"submit"</span><span class="html-tag">&gt;</span>Send<span class="html-tag">&lt;/button&gt;</span>
+<span class="html-tag">&lt;/form&gt;</span></code></pre></div><button class="complete-button" data-lesson="4">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="accessibility" data-title="Web accessibility a11y alt aria keyboard focus contrast semantic">
+          <div class="lesson-meta"><span>LESSON 05 · HTML</span><span>25 MIN</span></div><h2>Accessibility</h2><p class="lead">Accessible websites work with keyboards, screen readers, zoom, high contrast, and different ways of understanding information.</p>
+          <div class="topic-grid"><div><strong>Use native elements</strong><p>A real <code>&lt;button&gt;</code> already supports keyboard input.</p></div><div><strong>Visible focus</strong><p>Never remove outlines without a clear replacement.</p></div><div><strong>Useful alternatives</strong><p>Write meaningful <code>alt</code> text for informative images.</p></div><div><strong>ARIA last</strong><p>Use ARIA only when native HTML cannot express the behavior.</p></div></div><button class="complete-button" data-lesson="5">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="html-metadata" data-title="HTML metadata SEO title description Open Graph favicon canonical structured data">
+          <div class="lesson-meta"><span>LESSON 06 · HTML</span><span>20 MIN</span></div><h2>Metadata & SEO</h2><p class="lead">Metadata helps browsers, search engines, and social platforms understand and present a page.</p>
+          <div class="code-block"><div class="code-label"><span>HEAD</span><button class="copy-button">Copy</button></div><pre><code><span class="html-tag">&lt;title&gt;</span>WebStart — Learn Web Development<span class="html-tag">&lt;/title&gt;</span>
+<span class="html-tag">&lt;meta</span> <span class="html-attr">name</span>=<span class="str">"description"</span> <span class="html-attr">content</span>=<span class="str">"Learn HTML, CSS, and JavaScript."</span> <span class="html-tag">/&gt;</span>
+<span class="html-tag">&lt;meta</span> <span class="html-attr">property</span>=<span class="str">"og:title"</span> <span class="html-attr">content</span>=<span class="str">"WebStart"</span> <span class="html-tag">/&gt;</span>
+<span class="html-tag">&lt;link</span> <span class="html-attr">rel</span>=<span class="str">"icon"</span> <span class="html-attr">href</span>=<span class="str">"favicon.svg"</span> <span class="html-tag">/&gt;</span></code></pre></div><button class="complete-button" data-lesson="6">✓ Mark lesson complete</button>
+        </section>
+
+        <div class="course-divider css-divider"><span>CSS TRACK</span><strong>Layout and visual design</strong></div>
+        <section class="lesson" id="css-foundations" data-title="CSS foundations selectors cascade specificity inheritance properties">
+          <div class="lesson-meta"><span>LESSON 07 · CSS</span><span>20 MIN</span></div><h2>CSS foundations</h2><p class="lead">CSS selects elements and applies visual rules. The cascade decides which rule wins when several rules target the same property.</p>
+          <div class="code-block"><div class="code-label"><span>STYLES.CSS</span><button class="copy-button">Copy</button></div><pre><code><span class="css-sel">:root</span> { <span class="css-prop">--accent</span>: <span class="num">#6f38d2</span>; }
+
+<span class="css-sel">body</span> {
+  <span class="css-prop">font-family</span>: system-ui, sans-serif;
+  <span class="css-prop">color</span>: <span class="num">#1a1820</span>;
+  <span class="css-prop">background</span>: <span class="num">#f8f7fb</span>;
+}
+
+<span class="css-sel">.button:hover</span> { <span class="css-prop">background</span>: <span class="kw">var</span>(--accent); }</code></pre></div><button class="complete-button" data-lesson="7">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="box-model" data-title="CSS box model margin border padding content box sizing display position">
+          <div class="lesson-meta"><span>LESSON 08 · CSS</span><span>20 MIN</span></div><h2>The box model</h2><p class="lead">Every element is a box made from content, padding, border, and margin. Predictable sizing starts with <code>box-sizing</code>.</p>
+          <div class="code-block"><div class="code-label"><span>STYLES.CSS</span><button class="copy-button">Copy</button></div><pre><code><span class="css-sel">*</span> { <span class="css-prop">box-sizing</span>: border-box; }
+
+<span class="css-sel">.card</span> {
+  <span class="css-prop">width</span>: <span class="num">320px</span>;
+  <span class="css-prop">padding</span>: <span class="num">24px</span>;
+  <span class="css-prop">border</span>: <span class="num">1px</span> solid <span class="num">#ddd</span>;
+  <span class="css-prop">margin</span>: <span class="num">16px</span> auto;
+  <span class="css-prop">border-radius</span>: <span class="num">12px</span>;
+}</code></pre></div><button class="complete-button" data-lesson="8">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="flexbox" data-title="CSS Flexbox flex direction justify align gap wrap grow shrink basis">
+          <div class="lesson-meta"><span>LESSON 09 · CSS</span><span>25 MIN</span></div><h2>Flexbox</h2><p class="lead">Flexbox arranges items in one direction—a row or column—and makes alignment and flexible spacing straightforward.</p>
+          <div class="code-block"><div class="code-label"><span>STYLES.CSS</span><button class="copy-button">Copy</button></div><pre><code><span class="css-sel">.navigation</span> {
+  <span class="css-prop">display</span>: flex;
+  <span class="css-prop">align-items</span>: center;
+  <span class="css-prop">justify-content</span>: space-between;
+  <span class="css-prop">gap</span>: <span class="num">1rem</span>;
+}
+
+<span class="css-sel">.navigation__links</span> { <span class="css-prop">display</span>: flex; <span class="css-prop">gap</span>: <span class="num">1.5rem</span>; }</code></pre></div><div class="tip"><strong>Choose Flexbox when…</strong><p>The important relationship is primarily one-dimensional: across a row or down a column.</p></div><button class="complete-button" data-lesson="9">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="grid" data-title="CSS Grid columns rows areas minmax repeat auto fit layout">
+          <div class="lesson-meta"><span>LESSON 10 · CSS</span><span>25 MIN</span></div><h2>CSS Grid</h2><p class="lead">Grid controls rows and columns together. It is ideal for page layouts, dashboards, and responsive card collections.</p>
+          <div class="code-block"><div class="code-label"><span>STYLES.CSS</span><button class="copy-button">Copy</button></div><pre><code><span class="css-sel">.card-grid</span> {
+  <span class="css-prop">display</span>: grid;
+  <span class="css-prop">grid-template-columns</span>: repeat(auto-fit, minmax(<span class="num">240px</span>, <span class="num">1fr</span>));
+  <span class="css-prop">gap</span>: <span class="num">1rem</span>;
+}
+
+<span class="css-sel">.featured-card</span> { <span class="css-prop">grid-column</span>: span <span class="num">2</span>; }</code></pre></div><button class="complete-button" data-lesson="10">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="responsive" data-title="Responsive design mobile first media queries fluid clamp container queries images">
+          <div class="lesson-meta"><span>LESSON 11 · CSS</span><span>30 MIN</span></div><h2>Responsive design</h2><p class="lead">Responsive pages adapt to available space, input type, user preferences, and content—not to a list of specific devices.</p>
+          <div class="code-block"><div class="code-label"><span>STYLES.CSS</span><button class="copy-button">Copy</button></div><pre><code><span class="css-sel">.page</span> { <span class="css-prop">width</span>: min(<span class="num">100%</span> - <span class="num">2rem</span>, <span class="num">1100px</span>); <span class="css-prop">margin-inline</span>: auto; }
+<span class="css-sel">h1</span> { <span class="css-prop">font-size</span>: clamp(<span class="num">2.5rem</span>, <span class="num">8vw</span>, <span class="num">5rem</span>); }
+
+<span class="kw">@media</span> (max-width: <span class="num">700px</span>) {
+  <span class="css-sel">.sidebar</span> { <span class="css-prop">display</span>: none; }
+}</code></pre></div><button class="complete-button" data-lesson="11">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="modern-css" data-title="Modern CSS variables custom properties transitions animations transforms pseudo elements dark theme nesting">
+          <div class="lesson-meta"><span>LESSON 12 · CSS</span><span>30 MIN</span></div><h2>Modern CSS</h2><p class="lead">Custom properties create design systems. Transitions and animations add useful motion when they clarify state rather than distract.</p>
+          <div class="code-block"><div class="code-label"><span>STYLES.CSS</span><button class="copy-button">Copy</button></div><pre><code><span class="css-sel">:root</span> { <span class="css-prop">--surface</span>: white; <span class="css-prop">--text</span>: <span class="num">#17141d</span>; }
+<span class="css-sel">[data-theme="dark"]</span> { <span class="css-prop">--surface</span>: <span class="num">#17141d</span>; <span class="css-prop">--text</span>: white; }
+
+<span class="css-sel">.card</span> { <span class="css-prop">transition</span>: transform <span class="num">.2s</span> ease; }
+<span class="css-sel">.card:hover</span> { <span class="css-prop">transform</span>: translateY(<span class="num">-4px</span>); }
+
+<span class="kw">@media</span> (prefers-reduced-motion: reduce) {
+  <span class="css-sel">*</span> { <span class="css-prop">animation-duration</span>: <span class="num">.01ms</span> !important; }
+}</code></pre></div><button class="complete-button" data-lesson="12">✓ Mark lesson complete</button>
+        </section>
+
+        <div class="course-divider js-divider"><span>JAVASCRIPT TRACK</span><strong>Logic and interaction</strong></div>
+        <section class="lesson" id="js-foundations" data-title="JavaScript foundations variables let const types strings numbers booleans conditions loops">
+          <div class="lesson-meta"><span>LESSON 13 · JAVASCRIPT</span><span>25 MIN</span></div><h2>JavaScript foundations</h2><p class="lead">JavaScript stores data, makes decisions, and repeats actions. Prefer <code>const</code>, and use <code>let</code> only when a variable must be reassigned.</p>
+          <div class="code-block"><div class="code-label"><span>SCRIPT.JS</span><button class="copy-button">Copy</button></div><pre><code><span class="kw">const</span> student = <span class="str">'Andrew'</span>;
+<span class="kw">let</span> completedLessons = <span class="num">3</span>;
+<span class="kw">const</span> isFinished = completedLessons === <span class="num">18</span>;
+
+<span class="kw">if</span> (isFinished) {
+  console.<span class="fn">log</span>(<span class="str">`Congratulations, ${student}!`</span>);
+} <span class="kw">else</span> {
+  console.<span class="fn">log</span>(<span class="str">`${18 - completedLessons} lessons left.`</span>);
+}</code></pre></div><button class="complete-button" data-lesson="13">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="functions" data-title="JavaScript functions parameters return arrow functions scope closures logic loops">
+          <div class="lesson-meta"><span>LESSON 14 · JAVASCRIPT</span><span>25 MIN</span></div><h2>Functions & logic</h2><p class="lead">Functions package reusable behavior. Good functions do one clear job, have descriptive names, and return predictable results.</p>
+          <div class="code-block"><div class="code-label"><span>SCRIPT.JS</span><button class="copy-button">Copy</button></div><pre><code><span class="kw">function</span> <span class="fn">calculateTotal</span>(price, quantity, taxRate = <span class="num">0.2</span>) {
+  <span class="kw">const</span> subtotal = price * quantity;
+  <span class="kw">return</span> subtotal + subtotal * taxRate;
+}
+
+<span class="kw">const</span> total = <span class="fn">calculateTotal</span>(<span class="num">12.5</span>, <span class="num">2</span>);
+console.<span class="fn">log</span>(total); <span class="comment">// 30</span></code></pre></div><button class="complete-button" data-lesson="14">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="arrays-objects" data-title="JavaScript arrays objects map filter reduce destructuring spread JSON data">
+          <div class="lesson-meta"><span>LESSON 15 · JAVASCRIPT</span><span>30 MIN</span></div><h2>Arrays & objects</h2><p class="lead">Objects group related properties. Arrays store ordered collections and provide powerful methods for transforming data.</p>
+          <div class="code-block"><div class="code-label"><span>SCRIPT.JS</span><button class="copy-button">Copy</button></div><pre><code><span class="kw">const</span> courses = [
+  { title: <span class="str">'HTML'</span>, progress: <span class="num">100</span> },
+  { title: <span class="str">'CSS'</span>, progress: <span class="num">70</span> },
+  { title: <span class="str">'JavaScript'</span>, progress: <span class="num">25</span> }
+];
+
+<span class="kw">const</span> unfinished = courses
+  .<span class="fn">filter</span>(course =&gt; course.progress &lt; <span class="num">100</span>)
+  .<span class="fn">map</span>(course =&gt; course.title);</code></pre></div><button class="complete-button" data-lesson="15">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="dom" data-title="JavaScript DOM querySelector events addEventListener forms createElement classes dataset">
+          <div class="lesson-meta"><span>LESSON 16 · JAVASCRIPT</span><span>35 MIN</span></div><h2>The DOM & events</h2><p class="lead">The DOM is the browser’s object representation of your HTML. JavaScript can read it, change it, and respond to user actions.</p>
+          <div class="code-block"><div class="code-label"><span>SCRIPT.JS</span><button class="copy-button">Copy</button></div><pre><code><span class="kw">const</span> form = document.<span class="fn">querySelector</span>(<span class="str">'#task-form'</span>);
+<span class="kw">const</span> list = document.<span class="fn">querySelector</span>(<span class="str">'#task-list'</span>);
+
+form.<span class="fn">addEventListener</span>(<span class="str">'submit'</span>, event =&gt; {
+  event.<span class="fn">preventDefault</span>();
+  <span class="kw">const</span> input = form.elements.task;
+  <span class="kw">const</span> item = document.<span class="fn">createElement</span>(<span class="str">'li'</span>);
+  item.textContent = input.value;
+  list.<span class="fn">append</span>(item);
+  form.<span class="fn">reset</span>();
+});</code></pre></div><button class="complete-button" data-lesson="16">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="async" data-title="JavaScript async await fetch APIs promises try catch HTTP JSON loading error">
+          <div class="lesson-meta"><span>LESSON 17 · JAVASCRIPT</span><span>35 MIN</span></div><h2>Async JavaScript & APIs</h2><p class="lead">Network requests take time. Promises and <code>async/await</code> let the page keep working while data arrives.</p>
+          <div class="code-block"><div class="code-label"><span>SCRIPT.JS</span><button class="copy-button">Copy</button></div><pre><code><span class="kw">async function</span> <span class="fn">loadUser</span>(id) {
+  <span class="kw">try</span> {
+    <span class="kw">const</span> response = <span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">`https://api.example.com/users/${id}`</span>);
+    <span class="kw">if</span> (!response.ok) <span class="kw">throw new</span> <span class="type">Error</span>(<span class="str">'Request failed'</span>);
+    <span class="kw">return await</span> response.<span class="fn">json</span>();
+  } <span class="kw">catch</span> (error) {
+    console.<span class="fn">error</span>(error.message);
+    <span class="kw">return null</span>;
+  }
+}</code></pre></div><button class="complete-button" data-lesson="17">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson" id="modules-storage" data-title="JavaScript modules import export localStorage sessionStorage errors architecture">
+          <div class="lesson-meta"><span>LESSON 18 · JAVASCRIPT</span><span>30 MIN</span></div><h2>Modules & local storage</h2><p class="lead">Modules split code into focused files. Local storage preserves small pieces of string data between browser sessions.</p>
+          <div class="code-block"><div class="code-label"><span>SETTINGS.JS</span><button class="copy-button">Copy</button></div><pre><code><span class="kw">export function</span> <span class="fn">saveTheme</span>(theme) {
+  localStorage.<span class="fn">setItem</span>(<span class="str">'theme'</span>, theme);
+}
+
+<span class="kw">export function</span> <span class="fn">loadTheme</span>() {
+  <span class="kw">return</span> localStorage.<span class="fn">getItem</span>(<span class="str">'theme'</span>) ?? <span class="str">'light'</span>;
+}</code></pre></div>
+          <div class="tip"><strong>Storage limit</strong><p>Local storage is for small, non-sensitive preferences—not passwords, private data, or a replacement for a database.</p></div><button class="complete-button" data-lesson="18">✓ Mark lesson complete</button>
+        </section>
+
+        <section class="lesson project-lesson" id="final-project" data-title="Final project responsive task dashboard HTML CSS JavaScript">
+          <div class="lesson-meta"><span>FINAL PROJECT</span><span>BUILD IT YOURSELF</span></div><h2>Responsive task dashboard</h2><p class="lead">Combine all three tracks into a polished dashboard that adds, filters, completes, deletes, and remembers tasks.</p>
+          <div class="challenge-card"><span>PROJECT REQUIREMENTS</span><h3>TaskFlow Dashboard</h3><ul><li>Semantic layout with accessible task form and buttons</li><li>Responsive Grid/Flexbox design with light and dark themes</li><li>Add, complete, filter, and delete tasks through DOM events</li><li>Persist tasks and theme with local storage</li><li>Empty, loading, and error states with visible keyboard focus</li></ul><button id="solutionToggle">Show build plan <span>↓</span></button></div>
+          <div class="solution" id="solution"><div class="topic-grid"><div><strong>1. Model</strong><p>Store each task as <code>{ id, title, completed }</code>.</p></div><div><strong>2. Render</strong><p>Write one function that creates the visible list from state.</p></div><div><strong>3. Events</strong><p>Handle submit and list clicks; update state first.</p></div><div><strong>4. Persist</strong><p>Serialize the task array after every change.</p></div></div></div>
+        </section>
+      </article>
+    </section>
+
+    <section class="daily-section" id="daily-question">
+      <div class="daily-card"><div class="daily-top"><div><span class="eyebrow">QUESTION OF THE DAY</span><h2 id="dailyTitle">Loading today’s question…</h2></div><div class="streak"><strong id="streakCount">0</strong><span>DAY STREAK</span></div></div><p id="dailyPrompt"></p><div class="daily-options" id="dailyOptions"></div><div class="daily-feedback" id="dailyFeedback">A new web question appears each day.</div></div>
+    </section>
+
+    <section class="homework-section" id="homework">
+      <div class="section-heading compact"><span class="eyebrow">HOMEWORK LAB</span><h2>Build beyond the examples.</h2><p>Filter by track or difficulty. Each assignment has requirements and one optional hint.</p></div>
+      <div class="homework-filters"><button class="active" data-filter="all">All</button><button data-filter="html">HTML</button><button data-filter="css">CSS</button><button data-filter="javascript">JavaScript</button><button data-filter="advanced">Advanced</button></div>
+      <div class="homework-grid">
+        <article class="homework-card" data-level="html"><span class="level html-level">HTML</span><h3>Accessible recipe page</h3><p>Create a semantic recipe with navigation, images, ingredients, steps, and nutrition data.</p><ul><li>Logical heading outline</li><li>Useful image alternatives</li><li>Table with caption and headers</li></ul><button class="hint-toggle">Show hint</button><div class="hint">Use <code>article</code>, two <code>section</code> elements, <code>figure</code>, and a properly headed table.</div></article>
+        <article class="homework-card" data-level="css"><span class="level css-level">CSS</span><h3>Responsive pricing page</h3><p>Turn three pricing cards into a polished, fluid layout without changing the HTML.</p><ul><li>Grid with auto-fit</li><li>Featured plan state</li><li>Dark theme and reduced motion</li></ul><button class="hint-toggle">Show hint</button><div class="hint">Start mobile-first with one column, then use <code>repeat(auto-fit, minmax())</code>.</div></article>
+        <article class="homework-card" data-level="javascript"><span class="level js-level">JAVASCRIPT</span><h3>Quiz application</h3><p>Build a ten-question quiz with progress, scoring, explanations, and a restart button.</p><ul><li>Questions stored as objects</li><li>One reusable render function</li><li>Keyboard-friendly answers</li></ul><button class="hint-toggle">Show hint</button><div class="hint">Keep <code>currentIndex</code> and <code>score</code> as state, then render from that state.</div></article>
+        <article class="homework-card" data-level="javascript"><span class="level js-level">JAVASCRIPT</span><h3>Weather dashboard</h3><p>Fetch current weather, show loading and error states, and save recent cities.</p><ul><li>Async/await and fetch</li><li>Validated search form</li><li>Recent-search local storage</li></ul><button class="hint-toggle">Show hint</button><div class="hint">Separate API access, UI rendering, and storage into three focused functions.</div></article>
+        <article class="homework-card" data-level="advanced"><span class="level advanced">ADVANCED</span><h3>Kanban board</h3><p>Create a responsive three-column board with draggable tasks and persisted state.</p><ul><li>Pointer or drag events</li><li>Reusable task component</li><li>Import/export JSON</li></ul><button class="hint-toggle">Show hint</button><div class="hint">Use event delegation on the board and store each task’s column ID.</div></article>
+        <article class="homework-card" data-level="advanced"><span class="level advanced">ADVANCED</span><h3>Offline notes app</h3><p>Build a searchable notes app that works offline and can be installed.</p><ul><li>ES modules</li><li>Service worker cache</li><li>Accessible modal editor</li></ul><button class="hint-toggle">Show hint</button><div class="hint">Finish the app normally first, then add a manifest and cache only the static shell.</div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#top"><span class="brand-mark">&lt;/&gt;</span><span>WebStart</span></a><p>Structure it. Style it. Make it work.</p><a href="#top">Back to top ↑</a></footer>
+
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true"><div class="search-box"><div class="search-input-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search HTML, CSS, or JavaScript…" /><kbd>ESC</kbd></div><div class="search-results" id="searchResults"><p>Try “Flexbox”, “forms”, “DOM”, or “fetch”.</p></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
